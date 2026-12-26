@@ -46,3 +46,7 @@ Open a blank project for each practical. Follow the screenshot and setup instruc
 ---
 
 **Ayush Jakhmola** · [NULLPHANTOM](https://github.com/nullphantom26)
+
+## Network Topologies
+
+[Explore Network Topologies →](network-topologies/README.md)
